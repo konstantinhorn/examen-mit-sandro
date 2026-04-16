@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examen mit Sandro – Karteikarten lernen</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOPBAR -->
+  <nav class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#/" class="logo">
+        <span class="logo-r">E</span>xamen mit Sandro
+      </a>
+      <div class="nav-links" id="nav-links">
+        <!-- injected by JS -->
+      </div>
+      <div class="nav-actions" id="nav-actions">
+        <!-- injected by JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main id="app"></main>
+
+  <!-- MODAL OVERLAY -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal" id="modal-box" onclick="event.stopPropagation()">
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
